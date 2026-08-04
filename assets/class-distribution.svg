@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">DocCount class distribution</title>
+  <desc id="desc">The test set contains 180 photograph, 163 brand logo, 75 table, and 24 chart or graph questions.</desc>
+  <rect width="1200" height="390" fill="#ffffff"/>
+  <text x="54" y="54" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#171717">Question distribution</text>
+  <text x="54" y="84" font-family="Arial, sans-serif" font-size="16" fill="#666666">442 document-level counting questions</text>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#272727">
+    <text x="54" y="143">Photograph</text><text x="54" y="208">Brand logo</text><text x="54" y="273">Table</text><text x="54" y="338">Chart / graph</text>
+  </g>
+  <rect x="210" y="119" width="720" height="32" rx="4" fill="#117a8b"/>
+  <rect x="210" y="184" width="652" height="32" rx="4" fill="#db4b3f"/>
+  <rect x="210" y="249" width="300" height="32" rx="4" fill="#d99a23"/>
+  <rect x="210" y="314" width="96" height="32" rx="4" fill="#5755a5"/>
+  <g font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#171717">
+    <text x="948" y="143">180</text><text x="880" y="208">163</text><text x="528" y="273">75</text><text x="324" y="338">24</text>
+  </g>
+</svg>

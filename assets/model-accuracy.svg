@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+  <title id="title">DocCount exact-count accuracy</title>
+  <desc id="desc">Selected complete model runs evaluated with exact integer accuracy on all 442 questions.</desc>
+  <rect width="1200" height="590" fill="#ffffff"/>
+  <text x="54" y="54" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#171717">Exact-count accuracy</text>
+  <text x="54" y="84" font-family="Arial, sans-serif" font-size="16" fill="#666666">One complete run per model; denominator is all 442 questions</text>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#272727">
+    <text x="54" y="135">Kimi K2.5</text><text x="54" y="193">Qwen3.6 35B A3B</text><text x="54" y="251">Qwen3.5 397B A17B</text>
+    <text x="54" y="309">GPT-5.5</text><text x="54" y="367">Claude Sonnet 4.5</text><text x="54" y="425">GPT-5.2</text>
+    <text x="54" y="483">GLM-4.6V</text><text x="54" y="541">Gemma 4 31B IT</text>
+  </g>
+  <g>
+    <rect x="250" y="113" width="474" height="28" rx="4" fill="#117a8b"/>
+    <rect x="250" y="171" width="469" height="28" rx="4" fill="#db4b3f"/>
+    <rect x="250" y="229" width="460" height="28" rx="4" fill="#5755a5"/>
+    <rect x="250" y="287" width="447" height="28" rx="4" fill="#d99a23"/>
+    <rect x="250" y="345" width="443" height="28" rx="4" fill="#42945e"/>
+    <rect x="250" y="403" width="431" height="28" rx="4" fill="#c05c9a"/>
+    <rect x="250" y="461" width="419" height="28" rx="4" fill="#3974b8"/>
+    <rect x="250" y="519" width="396" height="28" rx="4" fill="#a5663f"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#171717">
+    <text x="740" y="135">72.85%</text><text x="735" y="193">72.17%</text><text x="726" y="251">70.81%</text>
+    <text x="713" y="309">68.78%</text><text x="709" y="367">68.10%</text><text x="697" y="425">66.29%</text>
+    <text x="685" y="483">64.48%</text><text x="662" y="541">60.86%</text>
+  </g>
+  <line x1="250" y1="101" x2="250" y2="557" stroke="#d5d7da"/>
+  <line x1="900" y1="101" x2="900" y2="557" stroke="#d5d7da" stroke-dasharray="5 5"/>
+  <text x="884" y="578" font-family="Arial, sans-serif" font-size="13" fill="#777777">100%</text>
+</svg>
