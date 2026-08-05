@@ -259,7 +259,7 @@ request retry behavior, and full-denominator scoring.
 
 The source code in this repository is licensed under the
 [Apache License 2.0](LICENSE). The DocCount dataset is distributed separately
-under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the
+under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). See the
 [dataset card](https://huggingface.co/datasets/adopd/DocCount) for intended use
 and limitations. Model checkpoints remain subject to their own licenses.
 
