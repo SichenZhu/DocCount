@@ -2,6 +2,7 @@
   <img src="assets/doccount-headline.png" width="100%" alt="DocCount: Counting Semantically Defined Entities in Documents">
   <p><strong>Reproducible multimodal evaluation for semantic counting in document images</strong></p>
   <p>
+    <a href="https://arxiv.org/abs/2608.04424">arXiv</a> |
     <a href="https://sichenzhu.github.io/thinking-with-anchors/">Project</a> |
     <a href="https://huggingface.co/datasets/adopd/DocCount">Dataset</a> |
     <a href="https://github.com/SichenZhu/ADOPD2026">ADOPD2026 Code</a> |
@@ -266,9 +267,13 @@ and limitations. Model checkpoints remain subject to their own licenses.
 ## Citation
 
 ```bibtex
-@misc{zhu2026thinkingwithanchors,
-  title={Thinking with Anchors: Grounded and Efficient Document Reasoning},
+@misc{zhu2026thinkinganchorsgroundedefficient,
+  title={Thinking with Anchors: Grounded and Efficient Document Reasoning}, 
   author={Sichen Zhu and Yuchen Zhu and Wenzhuo Xu and Jason Kuen and Wanrong Zhu and Jing Shi and Xuan Shen and Quanyi Wang and Yiwei Wang and Yujun Cai and Bing Shuai and Qin Zhang and Yongxin Chen and Shilong Liu and Molei Tao and Jiuxiang Gu},
-  year={2026}
+  year={2026},
+  eprint={2608.04424},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2608.04424}, 
 }
 ```
